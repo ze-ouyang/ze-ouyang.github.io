@@ -33,7 +33,7 @@ main:
 #  - title: "Links"
 #    url: /links/
 
-- title: "Publications"
+  - title: "Publications"
     url: /publications/
 
   - title: "Talks"
